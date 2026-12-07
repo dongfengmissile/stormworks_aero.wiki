@@ -17,8 +17,6 @@ The mod has been built with full XML support in mind. Use it to smooth out your 
 
 ## Wings and stalls
 
-![Airflow separating over a stalling wing](images/wing-stall.gif)
-
 **Vanilla**: a lot of people would usually hide wing pieces and control fins inside the fuselage so a plane flies without changing its exterior. Vanilla wings produce peak lift at 0 degrees and keep lifting when pitched nose-down. They do not have a sharp stall.
 
 **Aero**: remove hidden control fins, they're going to throw off your lift and balance. Mark your wings in the Aero wings workbench mode. Pick an aerofoil that fits the plane. Some lift better at low speed, and others keep drag low at high speed, reading is your best friend. 
