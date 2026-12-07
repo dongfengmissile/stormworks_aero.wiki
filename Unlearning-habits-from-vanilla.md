@@ -47,6 +47,6 @@ Visit [[Propellers and rotors]] for a more in-depth breakdown.
 
 **Vanilla**: usually removes instability and makes aircraft easier to fly for inexperienced players.
 
-**Aero**: a vanilla gyro will not save an unbalanced plane. Keep your center of lift behind your center of mass. Write custom stability augmentation scripts, get better at flying or a combination of both. Gyros will not work that well on Aero's rotor model for helicopters, as mentioned previously try to avoid them unless you see that it's stable.
+**Aero**: a vanilla gyro will not save an unbalanced plane. Keep your center of lift behind your center of mass. Write custom stability augmentation scripts, get better at flying or a combination of both.
 
-Turn off vanilla gyros and autopilots on your first test flights and make your seat's axis sensitives lower if you're finding yourself losing control.
+Disconnect vanilla gyros/autopilots on your first test flights and fly manually. Make your seat's axis sensitives lower if you're finding yourself losing control.
