@@ -1,8 +1,8 @@
 ### Getting Started
 * [[Home]]
 * [[Unlearning habits from vanilla]]
-* [[Converting a vanilla plane]]
 * [[Converting a vanilla helicopter]]
+* [[Converting a vanilla plane]]
 
 ### Setup
 * [[Installation guide]]
