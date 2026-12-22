@@ -9,7 +9,7 @@ Check where the center of mass sits before changing anything. On the preset heli
 ![Preset helicopter stability](images/heli-stability.png)<br>
 *Stability analysis is mostly meant for fixed-wing aircraft, so it may not reflect helicopter behavior accurately*
 
-Running a stability analysis (F7 -> Stability), we find that the helicopter has a low roll moment of inertia and has a nose-up tendency. The low roll inertia means that the craft could be unstable in the roll axis, which could lead to oscillations, but in this case a gyro will easily counteract it, so it is not a huge issue. This can be fixed by spreading the weight to the outer extremities of the craft, but we won't bother for this walkthrough as the already present gyro does a good job.
+Running a stability analysis (F7 -> Stability), we find that the helicopter has a low roll moment of inertia and has a nose-up tendency. The low roll inertia means that the craft could be unstable in the roll axis, which could lead to oscillations. This can be fixed by spreading the weight to the outer extremities of the craft, but we won't bother for this walkthrough as the already present gyro does a good job.
 
 As a side note, the stability analysis window may look intimidating, but reading the tooltips by hovering over the numbers can make it easier to understand. You can also just figure out the craft's stability in flight tests. It's not necessary to use this window, it just makes the process a lot faster.
 
