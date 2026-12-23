@@ -40,16 +40,22 @@ If the helicopter you're converting has a tip speed above Mach 0.8, simply reduc
 
 Clamp your main and tail rotors' maximum collective to somewhere around the best pitch value. Anything higher just reduces efficiency and increases the load on the engine.<br> *(large simplification for this guide, not true in some cases)*
 
-### 4. Test flight findings
+### 4. Optional, yet highly recommended
+
+<img width="280" height="450" alt="Vertical stabilizer marking" src="images/wing-marking.png" />
+
+Mark the small vertical stabilizers the preset helicopter comes with. This will improve directional stability once you have some airspeed, reducing the work the tail rotor has to do.
+
+### 5. Test flight findings
 
 ![Test flight](images/test-flight.png)
 
-Flying the preset helicopter after the changes, I found that the gyro was making the collective oscillate heavily, so I connected it straight to the pilot's seat for direct control. I also:
+Flying the preset helicopter after the changes, one of the first things that was noticed was that the gyro was making the collective oscillate heavily, so I connected it straight to the pilot's seat for direct control. I also:
 * Increased the gyro's damping to make the helicopter easier to fly
 * Disconnected the tail rotor from the angular velocity bound PID and connected it directly to the gyro
 * Clamped the rotors' collectives to the recommended values and made the collective sticky instead of reset
 
-### 5. Conclusion
+### 6. Conclusion
 
 With the rotor speeds in check, the mast tilted slightly forward, and the collective clamped and wired for direct control, the preset helicopter flies cleanly in Aero without fighting the controls. Most vanilla helicopters need the same few tweaks, depending on the airframe's quirks.
 
