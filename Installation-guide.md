@@ -5,7 +5,7 @@ Download the required files from [Releases](https://github.com/dongfengmissile/s
 SWML compatibility has had limited testing. If you run into a conflict with another mod, report the enabled mods and their versions along with the log files listed at the bottom.
 
 1. Install [SWML](https://swml.kivts.net/install).
-2. Open the launcher and click "Add mod" to import aero_swml.zip and/or mechanisms_swml.zip.
+2. Install it through the official community mods tab. Alternatively, if you want the latest additions/changes, open the launcher and click "Add mod" to manually import aero_swml.zip and/or mechanisms_swml.zip from [Releases](https://github.com/dongfengmissile/stormworks_aero/releases/latest).
 3. Enable the mods and launch.
 
 <table align="right">
