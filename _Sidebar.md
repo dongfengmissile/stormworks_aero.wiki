@@ -11,7 +11,7 @@
 * [[Analysis window]]
 * [[Flight debug screen]]
 * [[Propellers and rotors]]
-* [[Jet engine tweaks]]
+* [[Modular jet engines]]
 * [[G-force effects]]
 
 ### Advanced
